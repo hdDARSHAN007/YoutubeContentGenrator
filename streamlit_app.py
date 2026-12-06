@@ -165,7 +165,7 @@ if inputs:
             st.stop()
 
         graph = build_graph(key_input)
-        result = {}
+        result = dict(inputs)
         try:
             with st.status("Working...", expanded=True) as status:
                 for update in graph.stream(inputs, stream_mode="updates"):

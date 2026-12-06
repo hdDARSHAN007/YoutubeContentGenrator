@@ -2,7 +2,7 @@
 
 Turn any YouTube video into a **title** and a **blog post**. Paste a link, get the result in your browser.
 
-> 📸 *Add a screenshot here:* `![App screenshot](./screenshot.png)`
+> 📸 ![App screenshot](./screenshot.png)
 
 ## How it works
 
